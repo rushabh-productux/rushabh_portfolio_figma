@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RK – UX/UI Design Portfolio</title>
+<style>
+:root{--bg:#fafaf9;--card:#fff;--tx:#1c1917;--mu:#6b6560;--bd:#e7e5e4;--ac:#4f46e5;--acbg:#eef2ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121110;--card:#1c1a18;--tx:#f5f4f2;--mu:#a8a29e;--bd:#2e2b28;--ac:#a5b4fc;--acbg:#25234a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121110;--card:#1c1a18;--tx:#f5f4f2;--mu:#a8a29e;--bd:#2e2b28;--ac:#a5b4fc;--acbg:#25234a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 40px}
+.eyebrow{color:var(--ac);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:8px 0 16px;letter-spacing:-.02em}
+.lead{color:var(--mu);max-width:640px;font-size:18px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 18px}
+.stat b{display:block;font-size:24px}
+.stat span{color:var(--mu);font-size:13px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--bd);z-index:5}
+nav .w{display:flex;gap:8px;overflow-x:auto;padding:10px 20px}
+nav button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:6px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px;white-space:nowrap}
+nav button.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+section{padding:40px 0 8px}
+h2{font-size:26px;margin:0 0 4px}
+.sub{color:var(--mu);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:18px}
+.tag{align-self:flex-start;background:var(--acbg);color:var(--ac);font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px}
+.card p{margin:0;color:var(--mu);font-size:15px}
+.meta{font-size:13px;color:var(--mu);border-top:1px dashed var(--bd);padding-top:10px}
+.meta i{display:block;font-style:normal}
+.btn{margin-top:auto;display:inline-block;text-align:center;background:var(--ac);color:var(--bg);text-decoration:none;padding:9px 14px;border-radius:10px;font-weight:600;font-size:14px}
+.btn:focus-visible,nav button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+footer{padding:56px 0 64px;color:var(--mu);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="eyebrow">UX/UI Design Portfolio</div>
+<h1>Designing complex finance &amp; analytics products</h1>
+<p class="lead">A collection of interactive Figma prototypes across Accounts Payable, Business Intelligence, AI assistants and design systems, covering web and mobile.</p>
+<div class="stats">
+<div class="stat"><b>10</b><span>Figma files</span></div>
+<div class="stat"><b>4</b><span>Product areas</span></div>
+<div class="stat"><b>Web + Mobile</b><span>Platforms</span></div>
+<div class="stat"><b>3</b><span>Design systems</span></div>
+</div>
+</div></header>
+<nav><div class="w" id="f"></div></nav>
+<main class="w" id="m"></main>
+<footer><div class="w">Open any prototype in Figma to explore flows, components and states. &copy; RK</div></footer>
+<script>
+var F="https://www.figma.com/design/";
+var groups=[
+{k:"Accounts Payable",d:"End-to-end invoice and payables workflows for finance teams.",items:[
+{t:"Web v1: Accounts Payables",tag:"Web",u:F+"7ZhzBQeooMost5tCKBmjg9/Web--%3E-v1-Accounts-Payables?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Desktop experience for managing payables.",p:"Finance teams handled invoices, approvals and payments across scattered, manual steps.",o:"One clear workflow that makes status, approvals and payments easy to track."},
+{t:"Mobile v1: Accounts Payables",tag:"Mobile",u:F+"eb0NsKobWOAUeRhTCPFCgm/Mobile--%3E-v1-Accounts-Payables?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"On-the-go approvals and payables on mobile.",p:"Approvers were blocked when away from their desks, delaying payments.",o:"Quick, thumb-friendly approvals and payable tracking from anywhere."}]},
+{k:"Business Intelligence",d:"Dashboards and analytics for data-driven decisions.",items:[
+{t:"Web v4: Business Intelligence",tag:"Web",u:F+"tEQVI8taGao1FxqDHTYXMt/Web--%3E-v4-Business-Intelligence?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Fourth iteration of the BI web experience.",p:"Users struggled to find insights in dense, data-heavy reports.",o:"A refined, scannable analytics experience shaped over four design iterations."},
+{t:"Mobile v3: BI New Theme",tag:"Mobile",u:F+"WV5HyYhC7EcrqZ6GSuIlem/Mobile--%3E-v3-BI---New-theme--?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Mobile BI refreshed with a new visual theme.",p:"The mobile BI look felt dated and inconsistent with the web product.",o:"A modern, consistent theme that keeps charts and KPIs readable on small screens."},
+{t:"BI: Dashboards &amp; Widgets",tag:"Dashboards",u:F+"f2j0ecWvhnXjT9vIaXRxYM/BI--%3E-Dashboards-Widgets?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Dashboard layouts and reusable widgets.",p:"Every dashboard was designed from scratch, which was slow and inconsistent.",o:"A reusable widget kit that speeds up dashboard design and keeps data visuals uniform."}]},
+{k:"AI &amp; Support",d:"Conversational and help experiences.",items:[
+{t:"AP v2: Chatbot Design",tag:"Conversational UI",u:F+"QuHntJsiGPyByCRb5u4pLN/AP-v2--%3E-Chatbot-Design?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Chatbot interface for Accounts Payable users.",p:"Users needed quick answers about invoices and payments without digging through screens.",o:"A conversational interface that gives instant answers and guides users to next steps."},
+{t:"AP v2: HelpDesk Design Versions",tag:"Support",u:F+"Xq1vUcAmIMNEZhdk9maAnK/AP--v2-%3E-HelpDesk-Design-Versions?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"HelpDesk design explorations and versions.",p:"Support requests were hard to raise and follow up on inside the product.",o:"Multiple design versions explored to find the clearest way to raise and track tickets."}]},
+{k:"Design Systems",d:"Component libraries that keep products consistent and fast to build.",items:[
+{t:"AP BI: General Component Library",tag:"Components",u:F+"yVbEpDQJ6qRs5dUb8DWFih/AP-BI--%3E-General-Component-library?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Core UI components shared across products.",p:"Teams rebuilt the same UI elements, causing inconsistency and wasted effort.",o:"A shared component foundation for consistent, faster design and development handoff."},
+{t:"AP BI: Component Library v3",tag:"Components",u:F+"ZcgiLpM7XGBNb628Lh3D4O/AP-BI--%3E-Component-lib-v3?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Third version of the component library.",p:"The earlier library needed better structure and coverage as products grew.",o:"A more scalable, better organised v3 that supports both AP and BI products."},
+{t:"AP BI: Forms Component Library",tag:"Forms",u:F+"Hl6RZFxSw8riIPhz1wxzPi/AP-BI--%3E-Forms-Component-library?m=auto&t=7IjK0EiMhXwbjYmG-6",s:"Form fields, validation and input patterns.",p:"Data-entry forms varied in layout and error handling, which led to user mistakes.",o:"Standardised form patterns with clear validation that reduce input errors."}]}
+];
+var f=document.getElementById("f"),m=document.getElementById("m"),cur="All";
+function render(){
+var h="";
+groups.forEach(function(g){
+if(cur!=="All"&&cur!==g.k)return;
+h+='<section><h2>'+g.k+'</h2><p class="sub">'+g.d+'</p><div class="grid">';
+g.items.forEach(function(i){
+h+='<article class="card"><span class="tag">'+i.tag+'</span><h3>'+i.t+'</h3><p>'+i.s+'</p>'+
+'<div class="meta"><i><b>Role:</b> UX/UI Designer</i><i><b>Problem:</b> '+i.p+'</i><i><b>Outcome:</b> '+i.o+'</i></div>'+
+'<a class="btn" href="'+i.u+'" target="_blank" rel="noopener">View prototype in Figma</a></article>';
+});
+h+='</div></section>';
+});
+m.innerHTML=h;
+Array.prototype.forEach.call(f.children,function(b){b.className=b.dataset.k===cur?"on":""});
+}
+["All"].concat(groups.map(function(g){return g.k})).forEach(function(k){
+var b=document.createElement("button");b.innerHTML=k;b.dataset.k=b.textContent;
+b.onclick=function(){cur=b.dataset.k;render()};f.appendChild(b);
+});
+groups.forEach(function(g){g.k=g.k.replace("&amp;","&")});
+render();
+</script>
+</body>
+</html>
